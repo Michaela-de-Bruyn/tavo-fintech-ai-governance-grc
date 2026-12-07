@@ -1,0 +1,3 @@
+Tool ID,Tool,Provider,Intended use,Product tier,Account owner,Data classes requested,Approval status,Last review,Next review,Evidence reference
+TOOL-001,Claude,Anthropic,"Drafting, explanation and synthetic-data scenarios",To be determined,To be assigned,Public / synthetic only,Not assessed,,,Vendor review outstanding
+TOOL-002,Cursor,Anysphere,IDE-assisted development on synthetic or approved code,To be determined,To be assigned,Public / synthetic only,Not assessed,,,Vendor review outstanding

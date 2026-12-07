@@ -1,0 +1,3 @@
+Evidence ID,Control or Test ID,Description,Source,Date captured,Owner,Classification,Storage path,Redaction completed,Review status,Notes
+EVD-001,,Repository scope and initial baseline,GitHub commit,2026-12-07,GRC Coordinator,Public,GitHub repository,Not applicable,Recorded,Draft governance documents and scenario assumptions
+EVD-002,,Wazuh lab evidence,,,,,,,Planned,No Wazuh installation or test evidence captured
