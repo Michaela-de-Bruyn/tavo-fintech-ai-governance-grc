@@ -44,6 +44,7 @@ See [Company Profile](docs/01-company-profile.md) and [Project Charter](docs/02-
 | [Company profile](docs/01-company-profile.md) | Fictional company, services, data and technology assumptions |
 | [Project charter](docs/02-project-charter.md) | Problem, objectives, scope, deliverables and success measures |
 | [Current-state gap assessment](docs/03-current-state-gap-assessment.md) | Assumed process gaps and target-state improvements |
+| [Target operating model](docs/04-target-operating-model.md) | Future-state AI approval and monitoring workflow |
 | [Process improvement measures](docs/05-process-improvement-measures.md) | Proposed metrics and continual improvement cycle |
 | [AI Acceptable Use Policy](governance/01-ai-acceptable-use-policy.md) | Permitted use, prohibited data, human review and incidents |
 | [AI Data Handling Standard](governance/02-ai-data-handling-standard.md) | Classification and prompt/output handling rules |
